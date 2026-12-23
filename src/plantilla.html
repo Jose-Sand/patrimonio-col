@@ -7,7 +7,7 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#170b0f);--ink:light-dark(#1d1215,#f6ecee);--mut:light-dark(#66555a,#bda9ae);--line:light-dark(#e2d8da,#3d262d);--soft:light-dark(#f7f1f2,#241318);--wine:light-dark(#6a1029,#6a1029);--hot:light-dark(#a3123a,#ff8aa6);--gold:#f0b429}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(26px,4vw,52px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
 h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
@@ -31,24 +31,30 @@ input[type=search],select{border:1px solid var(--mut);border-radius:6px;backgrou
 table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}th{text-align:left;font-size:14px;color:var(--mut);font-weight:500;padding:8px 10px 8px 0;border-bottom:1px solid var(--ink)}td{padding:0 10px 0 0;border-bottom:1px solid var(--line);height:46px}.num{text-align:right;white-space:nowrap}td button{border:0;background:none;padding:8px 0;min-height:44px;text-align:left;font-weight:600;text-decoration:underline;text-decoration-color:var(--mut);text-underline-offset:4px}
 .more{border:1px solid var(--ink);background:none;border-radius:6px;min-height:44px;padding:0 18px;margin-top:16px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:18px}.rk button{all:unset;cursor:pointer;display:block;width:100%;padding:5px 0}.rk button:focus-visible{outline:3px solid var(--gold)}.rk .bar{margin:0}
-@media(min-width:821px){.ex>div{position:sticky;top:16px}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}.nav .in{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:20px}
+.nav a{color:inherit;text-decoration:none;display:flex;align-items:center;min-height:44px}.nav .br{font-weight:700;gap:10px}.nav svg{width:30px;height:30px;margin:0;flex:none}
+.nav nav{display:flex;gap:24px;font-size:15px}.nav nav a:hover,.nav nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--hot);text-decoration-thickness:2px;text-underline-offset:7px}#mn{display:none;border:1px solid var(--ink);border-radius:6px;background:none;min-height:44px;padding:0 14px}
+@media(min-width:821px){.ex>div{position:sticky;top:76px}}
+@media(max-width:1080px){#mn{display:block}.nav nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;font-size:16px;padding:0 max(5vw,16px) 8px;background:var(--bg);border-bottom:1px solid var(--line);max-height:calc(100dvh - 61px);overflow:auto}.nav nav.op{display:flex}.nav nav a{border-top:1px solid var(--line);min-height:48px}}
 @media(max-width:820px){.ex,.two{grid-template-columns:minmax(0,1fr);gap:28px}.pay{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.split{flex-direction:column}.split div{flex:none!important;min-height:0;display:flex;justify-content:space-between;align-items:center;gap:12px}.h{display:none}.card{padding:16px}table{font-size:14px}}
 </style></head><body>
-<header class="band"><div class="in" style="padding-bottom:0"><h1>Qué tienen y qué hacen los congresistas de Colombia</h1>
+<div class="nav"><div class="in"><a class="br" href="#inicio"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#6a1029"/><path fill="#fff" d="M6.0 45.0A26 26 0 0 1 12.4 27.9L20.7 35.2A15 15 0 0 0 17.0 45.0ZM14.9 25.4A26 26 0 0 1 30.2 19.1L31.0 30.0A15 15 0 0 0 22.2 33.7ZM33.8 19.1A26 26 0 0 1 49.1 25.4L41.8 33.7A15 15 0 0 0 33.0 30.0ZM51.6 27.9A26 26 0 0 1 58.0 45.0L47.0 45.0A15 15 0 0 0 43.3 35.2Z"/><path fill="#f0b429" d="M22 45a10 10 0 0 1 20 0Z"/></svg>Patrimonio del Congreso</a><button id="mn" aria-expanded="false" aria-controls="nv">Menú</button>
+<nav id="nv" aria-label="Secciones"><a href="#curules" data-n="S">Senado</a><a href="#curules" data-n="C">Cámara</a><a href="#buscar">Buscar</a><a href="#sueldo">Cuánto ganan</a><a href="#ranking">Más patrimonio y deudas</a><a href="#lectura">Cómo leerlo</a><a href="#fuentes">Fuentes</a></nav></div></div>
+<header class="band" id="inicio"><div class="in" style="padding-bottom:0"><h1>Qué tienen y qué hacen los congresistas de Colombia</h1>
 <p>Patrimonio, deudas, proyectos, asistencia y conflictos de interés de los 102 senadores y 182 representantes que aparecen en las listas oficiales del Congreso 2026-2030. Todo sale de fuentes del Estado.</p></div></header>
-<section class="band wine"><div class="in pay"><div><div class="big">$753,4 M</div><p>brutos recibió en 2025 un congresista<br>que trabajó todo el año. Es igual en las dos cámaras.</p></div>
+<section class="band wine" id="sueldo"><div class="in pay"><div><div class="big">$753,4 M</div><p>brutos recibió en 2025 un congresista<br>que trabajó todo el año. Es igual en las dos cámaras.</p></div>
 <div><div class="split"><div style="flex:57"><b>$429,7 M</b>Sueldo y primas</div><div style="flex:35"><b>$265,7 M</b>Gastos de representación</div><div style="flex:15"><b>$58 M</b>Cesantías</div></div>
 <p class="s">Equivale a unos $62,8 M por mes. Es lo que reportan sus propias declaraciones de renta y de bienes. El Decreto 0030 de 2026 les quitó la prima especial, de cerca de $17 M al mes, a quienes se posesionaron desde el 20 de julio de 2026; ese decreto está demandado ante el Consejo de Estado. M = millones de pesos.</p></div></div></section>
-<main class="band"><div class="in"><h2>Toca una curul o busca un nombre</h2>
+<main class="band"><div class="in"><h2 id="curules">Toca una curul o busca un nombre</h2>
 <div class="row"><div class="seg" id="ch"><button data-v="S">Senado</button><button data-v="C">Cámara</button></div><div class="seg" id="md"><button data-v="p">Por partido</button><button data-v="f">Por declaración</button></div></div>
 <div class="ex"><div><svg id="hemi" viewBox="0 0 640 335" role="img" aria-label="Hemiciclo; las mismas personas están en la lista de abajo"></svg><div class="chips" id="chips"></div></div><article class="card" id="card" aria-live="polite" tabindex="-1"></article></div>
-<div class="row" style="margin-top:36px"><input type="search" id="q" placeholder="Nombre, partido o departamento" aria-label="Buscar congresista"><select id="so" aria-label="Ordenar"><option value="pat">Mayor patrimonio</option><option value="a">Por apellido</option><option value="deu">Mayor deuda</option><option value="br">Más bienes, sin restar deudas</option><option value="ing">Mayores ingresos</option><option value="py">Más proyectos presentados</option><option value="f">Declaración más reciente</option></select></div>
+<div class="row" id="buscar" style="margin-top:36px"><input type="search" id="q" placeholder="Nombre, partido o departamento" aria-label="Buscar congresista"><select id="so" aria-label="Ordenar"><option value="pat">Mayor patrimonio</option><option value="a">Por apellido</option><option value="deu">Mayor deuda</option><option value="br">Más bienes, sin restar deudas</option><option value="ing">Mayores ingresos</option><option value="py">Más proyectos presentados</option><option value="f">Declaración más reciente</option></select></div>
 <p class="s mut" id="cnt" style="margin:12px 0 0"></p>
 <table><thead><tr><th>Nombre</th><th class="h">Partido</th><th class="h">Región</th><th class="num" id="c4">Patrimonio</th><th class="num" id="c5">Deudas</th></tr></thead><tbody id="tb"></tbody></table><button class="more" id="mo">Ver más</button></div></main>
-<section class="band" style="background:var(--soft)"><div class="in"><h2>Quiénes tienen más patrimonio y más deudas</h2><p class="mut">Los quince primeros de cada lista, según la declaración de renta. El año de cada declaración está al lado del nombre.</p>
+<section class="band" id="ranking" style="background:var(--soft)"><div class="in"><h2>Quiénes tienen más patrimonio y más deudas</h2><p class="mut">Los quince primeros de cada lista, según la declaración de renta. El año de cada declaración está al lado del nombre.</p>
 <div class="two"><div><h3>Patrimonio, ya restadas las deudas</h3><div class="rk" id="r1"></div></div><div><h3>Deudas</h3><div class="rk" id="r2"></div></div></div></div></section>
-<section class="band"><div class="in two" style="margin-top:0"><div><h2>Cómo leer estas cifras</h2>
+<section class="band"><div class="in two" style="margin-top:0"><div><h2 id="lectura">Cómo leer estas cifras</h2>
 <p><b>El patrimonio</b> es el de la declaración de renta ante la DIAN: todo lo que tiene la persona, menos lo que debe. Se leyó una por una en la Consulta Ciudadana de Función Pública el 23 de diciembre de 2026.</p>
 <p><b>El año cambia de una persona a otra.</b> Se usó la declaración de renta de su publicación más reciente, que puede ser de un año anterior. La ficha dice cuál es.</p>
 <p><b>Los bienes detallados salen de otro documento:</b> la declaración de bienes de la Ley 2013 de 2019, donde cada quien escribe qué tiene y dónde. Muchos anotan solo una parte, y por eso casi nunca suma lo mismo que el patrimonio.</p>
@@ -61,7 +67,7 @@ table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}th{text
 <p><b>Decisiones judiciales.</b> Solo aparecen condenas anunciadas por la Corte Suprema en sus comunicados. Que una ficha no diga nada no significa que la persona no tenga procesos: los que están en investigación no son públicos.</p>
 <p><b>Lo que todavía falta.</b> Cómo votó cada uno y la plata de sus campañas. El Senado tiene 103 curules, pero su página oficial lista 102 senadores.</p>
 <p><b>El cruce se hizo por nombre y apellidos.</b> Las cédulas, las direcciones y los nombres de familiares se dejaron por fuera.</p></div>
-<div><h2>Fuentes</h2><div id="src" class="s"></div></div></div></section>
+<div><h2 id="fuentes">Fuentes</h2><div id="src" class="s"></div></div></div></section>
 <script>
 {
 const A=/*DATA*/[],PR=/*PROY*/{};
@@ -115,8 +121,10 @@ function list(){const v=(r,k)=>k=='ing'?r.k?r.k.i.T||0:-1e9:k=='py'?r.o.pa?.leng
 const o=T.q?A.filter(r=>r.c!=T.ch&&N(T.q).split(/\s+/).every(w=>r.z.includes(w))).length:0;
 $('cnt').textContent=`${H.length} ${T.ch=='S'?'en el Senado':'en la Cámara'}`+(o?`. Hay ${o} más en ${T.ch=='S'?'la Cámara':'el Senado'}.`:'');
 $('tb').innerHTML=H.slice(0,T.lim).map(r=>`<tr><td><button data-i="${r.id}">${E(r.n)}</button></td><td class="h">${E(r.p)}</td><td class="h">${E(r.d)}</td><td class="num">${r.r?F(T.so=='br'?r.r.b:r.r.l):'<span class="mut">sin datos</span>'}</td><td class="num">${T.so=='py'?r.o.pa?.length||0:T.so=='ing'?(r.k?F(r.k.i.T||0):''):r.r?F(r.r.d):'<span class="mut">sin datos</span>'}</td></tr>`).join('');$('mo').hidden=H.length<=T.lim;$('c5').textContent=T.so=='py'?'Proyectos':T.so=='ing'?'Ingresos del año':'Deudas';$('c4').textContent=T.so=='br'?'Sin restar deudas':'Patrimonio'}
-function all(){for(const i of['ch','md'])$(i).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',T[i]==b.dataset.v));hemi();list();card()}
+function all(){$('nv').querySelectorAll('[data-n]').forEach(a=>a.dataset.n==T.ch?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));for(const i of['ch','md'])$(i).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',T[i]==b.dataset.v));hemi();list();card()}
 const pick=(id,go)=>{const r=A.find(x=>x.id==id);if(!r)return;T.sel=id;if(r.c!=T.ch){T.ch=r.c;T.k='';T.q=$('q').value=''}all();try{history.replaceState(null,'','#'+id)}catch{}if(go)$('card').scrollIntoView({block:'start'})};
+const mn=o=>{$('nv').classList.toggle('op',o);$('mn').setAttribute('aria-expanded',o)};$('mn').onclick=()=>mn(!$('nv').classList.contains('op'));addEventListener('keydown',e=>{if(e.key=='Escape')mn(false)});addEventListener('click',e=>{if(!e.target.closest('.nav'))mn(false)});
+$('nv').parentNode.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;mn(false);const c=a.dataset.n;if(c&&c!=T.ch)$('ch').querySelector(`[data-v=${c}]`).click();if(a.hash=='#buscar')setTimeout(()=>$('q').focus({preventScroll:true}),50)});
 addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)return pick(b.dataset.i,b.tagName!='circle'||innerWidth<821);const k=e.target.closest('[data-k]');if(k){T.k=T.k==k.dataset.k?'':k.dataset.k;T.lim=25;return all()}const v=e.target.closest('[data-v]');if(v){T[v.parentNode.id]=v.dataset.v;T.k='';T.lim=25;if(v.parentNode.id=='ch')T.sel=A.filter(r=>r.c==T.ch).sort((a,b)=>(b.r?.l||0)-(a.r?.l||0))[0].id;all()}});
 $('q').oninput=e=>{T.q=e.target.value.trim();T.lim=25;if(T.q&&!A.some(hit)){const o=T.ch=='S'?'C':'S';if(A.some(r=>r.c==o&&N(T.q).split(/\s+/).every(w=>r.z.includes(w)))){T.ch=o;T.k=''}}all()};$('so').onchange=e=>{T.so=e.target.value;list()};$('mo').onclick=()=>{T.lim+=50;list()};
 const rk=(k,el)=>{const H=A.filter(r=>r.r).sort((a,b)=>b.r[k]-a.r[k]).slice(0,15),mx=H[0].r[k];$(el).innerHTML=H.map(r=>`<button data-i="${r.id}"><div class="bar"><div><span>${E(r.n)} <span class="mut">${r.c=='S'?'Senado':'Cámara'}, ${r.r.y}</span></span><b>${F(r.r[k])}</b></div><u style="width:${r.r[k]/mx*100}%"></u></div></button>`).join('')};rk('l','r1');rk('d','r2');
