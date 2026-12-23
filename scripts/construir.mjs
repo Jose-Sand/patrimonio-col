@@ -1,5 +1,5 @@
 // Genera public/index.html a partir de src/plantilla.html src/datos.json y src/proyectos.json
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const leer = f => JSON.stringify(JSON.parse(readFileSync(f, 'utf8')));
 const datos = leer('src/datos.json'), proyectos = leer('src/proyectos.json');
@@ -12,3 +12,4 @@ const html = readFileSync('src/plantilla.html', 'utf8')
 
 mkdirSync('public', { recursive: true });
 writeFileSync('public/index.html', html);
+cpSync('src/iconos', 'public', { recursive: true });

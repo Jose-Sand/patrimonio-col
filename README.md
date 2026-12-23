@@ -22,6 +22,7 @@ No se incluyen cédulas, direcciones ni nombres de familiares.
 - `src/datos.json`: un congresista por línea. Los valores están en millones de pesos.
 - `src/proyectos.json`: proyectos de ley y proposiciones, que los congresistas citan por posición.
 - `src/plantilla.html`: la página.
+- `src/iconos/`: el ícono de la pestaña y del celular.
 - `scripts/construir.mjs`: los une y genera `public/index.html`.
 
 ## Verla en tu computador
