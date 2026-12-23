@@ -2,20 +2,27 @@
 
 **https://patrimonio-del-congreso.vercel.app**
 
-Página con el patrimonio, las deudas, los bienes y los ingresos que declaran los 285 congresistas de Colombia (2026-2030).
+Página con lo que tienen y lo que hacen los congresistas de Colombia (2026-2030): 102 senadores y 182 representantes, según las listas oficiales. Solo usa fuentes del Estado.
 
-Todo sale de la [Consulta Ciudadana de Función Pública](https://www.funcionpublica.gov.co/fdci/consultaCiudadana/index), consultada el 23 de diciembre de 2026:
+El patrimonio sale de la [Consulta Ciudadana de Función Pública](https://www.funcionpublica.gov.co/fdci/consultaCiudadana/index), consultada el 23 de diciembre de 2026:
 
-- El patrimonio y las deudas (`r` en los datos) son los de la declaración de renta ante la DIAN: casillas 29, 30 y 31. Hay cifras de 239 de los 285.
-- Los bienes detallados y los ingresos (`k`) son los de la declaración de la Ley 2013 de 2019. Hay cifras de 252.
+- El patrimonio y las deudas (`r` en los datos) son los de la declaración de renta ante la DIAN: casillas 29, 30 y 31. Hay cifras de 238 de los 284.
+- Los bienes detallados y los ingresos (`k`) son los de la declaración de la Ley 2013 de 2019. Hay cifras de 250.
+
+Lo demás (`o` en los datos) sale de:
+
+- Comisiones, contacto, proyectos, control político, votos e informes: páginas del Senado, de la Cámara y Leyes del Senado.
+- Asistencia a plenarias de la Cámara: datos.gov.co, conjunto `48i3-vuny`.
+- Condenas: comunicados de la Corte Suprema de Justicia.
 
 No se incluyen cédulas, direcciones ni nombres de familiares.
 
 ## Archivos
 
 - `src/datos.json`: un congresista por línea. Los valores están en millones de pesos.
+- `src/proyectos.json`: proyectos de ley y proposiciones, que los congresistas citan por posición.
 - `src/plantilla.html`: la página.
-- `scripts/construir.mjs`: une los dos y genera `public/index.html`.
+- `scripts/construir.mjs`: los une y genera `public/index.html`.
 
 ## Verla en tu computador
 
