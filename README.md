@@ -13,6 +13,7 @@ Lo demás (`o` en los datos) sale de:
 
 - Comisiones, contacto, proyectos, control político, votos e informes: páginas del Senado, de la Cámara y Leyes del Senado.
 - Asistencia a plenarias de la Cámara: datos.gov.co, conjunto `48i3-vuny`.
+- Estudios (`ed`): perfiles del Congreso, hojas de vida del SIGEP de Función Pública y boletines de prensa del Senado. Hay datos de 239 de los 284.
 - Actividad de las empresas: registro mercantil (Confecámaras) en datos.gov.co, conjunto `c82u-588k`.
 - Condenas: comunicados de la Corte Suprema de Justicia.
 
