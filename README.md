@@ -15,6 +15,7 @@ Lo demás (`o` en los datos) sale de:
 - Asistencia a plenarias de la Cámara: datos.gov.co, conjunto `48i3-vuny`.
 - Estudios (`ed`): perfiles del Congreso, hojas de vida del SIGEP de Función Pública y boletines de prensa del Senado. Hay datos de 239 de los 284.
 - Actividad de las empresas: registro mercantil (Confecámaras) en datos.gov.co, conjunto `c82u-588k`.
+- Cuentas de campaña (`cp`): Cuentas Claras del Consejo Nacional Electoral, formularios 6B, 6.1B, 6.2B y 7.2B de Congreso y CITREP 2026, consultados el 24 de diciembre de 2026.
 - Votaciones de plenaria (`vo`, una letra por votación de `src/votos.json`: S, N, D si la Gaceta pone a la persona en ambos lados, y - si no aparece): registros de la Cámara y actas de la Gaceta del Congreso.
 - Condenas: comunicados de la Corte Suprema de Justicia.
 
