@@ -16,7 +16,6 @@ Lo demás (`o` en los datos) sale de:
 - Estudios (`ed`): perfiles del Congreso, hojas de vida del SIGEP de Función Pública y boletines de prensa del Senado. Hay datos de 239 de los 284.
 - Actividad de las empresas: registro mercantil (Confecámaras) en datos.gov.co, conjunto `c82u-588k`.
 - Cuentas de campaña (`cp`): Cuentas Claras del Consejo Nacional Electoral, formularios 6B, 6.1B, 6.2B y 7.2B de Congreso y CITREP 2026, consultados el 24 de diciembre de 2026.
-- Votaciones de plenaria (`vo`, una letra por votación de `src/votos.json`: S, N, D si la Gaceta pone a la persona en ambos lados, y - si no aparece): registros de la Cámara y actas de la Gaceta del Congreso.
 - Condenas: comunicados de la Corte Suprema de Justicia.
 
 No se incluyen cédulas, direcciones ni nombres de familiares.
@@ -25,7 +24,6 @@ No se incluyen cédulas, direcciones ni nombres de familiares.
 
 - `src/datos.json`: un congresista por línea. Los valores están en millones de pesos.
 - `src/proyectos.json`: proyectos de ley y proposiciones, que los congresistas citan por posición.
-- `src/votos.json`: las votaciones de cada cámara, con fecha, resultado y fuente.
 - `src/plantilla.html`: la página.
 - `src/iconos/`: el ícono de la pestaña y del celular.
 - `scripts/construir.mjs`: los une y genera `public/index.html`.
